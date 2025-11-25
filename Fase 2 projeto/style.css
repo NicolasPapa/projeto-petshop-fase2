@@ -1,0 +1,168 @@
+/* style.css */
+
+/* Estiliza o corpo (body) da página inteira */
+body {
+    font-family: Arial, sans-serif; /* Define a família da fonte principal */
+    margin: 0; /* Remove a margem padrão do navegador */
+    padding: 0; /* Remove o preenchimento padrão do navegador */
+    background-color: #f4f4f4; /* Define uma cor de fundo cinza claro para a página */
+    color: #333; /* Define a cor do texto principal */
+}
+
+/* Estiliza o cabeçalho (header) da página */
+header {
+    background-image: url('dogg.jpg'); /* Define a imagem de fundo do cabeçalho */
+    background-size: cover; /* Faz a imagem cobrir todo o espaço do cabeçalho */
+    background-position: center; /* Centraliza a imagem de fundo */
+    background-repeat: no-repeat; /* Impede que a imagem se repita */
+
+    /* Usa Flexbox para centralizar o conteúdo vertical e horizontalmente */
+    display: flex; /* Ativa o modo Flexbox */
+    flex-direction: column; /* Organiza os itens em coluna */
+    justify-content: center; /* Centraliza verticalmente */
+    align-items: center; /* Centraliza horizontalmente */
+    text-align: center; /* Alinha o texto ao centro */
+    height: 40vh; /* Define a altura do cabeçalho como 40% da altura da tela */
+    color: rgb(255, 255, 255); /* Define a cor do texto como branco para contrastar com a imagem */
+    text-shadow: 2px 2px 4px #ffffff; /* Adiciona uma sombra ao texto para melhorar a legibilidade */
+}
+
+/* Estiliza a seção de navegação (menu) */
+nav {
+    background-color: rgba(0, 0, 0, 0.7); /* Define um fundo preto semi-transparente */
+    padding: 10px; /* Adiciona espaçamento interno */
+    border-radius: 10px; /* Arredonda as bordas */
+    margin-top: 20px; /* Adiciona uma margem no topo para separar do conteúdo acima */
+}
+
+/* Estiliza os links (a) dentro da navegação */
+nav a {
+    color: #fff; /* Define a cor do texto dos links como branco */
+    text-decoration: none; /* Remove o sublinhado padrão dos links */
+    font-weight: bold; /* Deixa o texto em negrito */
+    margin: 0 10px; /* Adiciona margem horizontal entre os links */
+    font-size: 1.2em; /* Aumenta o tamanho da fonte */
+}
+
+/* Estiliza os links da navegação quando o mouse passa por cima (:hover) */
+nav a:hover {
+    color: #f1c40f; /* Muda a cor do texto para amarelo */
+}
+
+/* Estiliza a seção de conteúdo principal (main) */
+main {
+    max-width: 800px; /* Define a largura máxima do conteúdo */
+    margin: 20px auto; /* Centraliza o conteúdo na página com margens superior/inferior de 20px */
+    padding: 20px; /* Adiciona espaçamento interno */
+    background-color: white; /* Define um fundo branco para a área de conteúdo */
+    box-shadow: 0 0 10px rgba(0,0,0,0.1); /* Adiciona uma sombra suave */
+    border-radius: 8px; /* Arredonda as bordas */
+    text-align: center; /* Centraliza o texto dentro da seção main */
+}
+
+/* Estiliza os títulos de nível 2 (h2) */
+h2 {
+    color: #2c3e50; /* Define a cor do texto */
+    border-bottom: 2px solid #f1c40f; /* Adiciona uma linha amarela abaixo do texto */
+    display: inline-block; /* Faz com que a borda tenha a largura do texto */
+    padding-bottom: 5px; /* Adiciona um espaçamento abaixo do texto, antes da borda */
+}
+
+/* Estiliza os títulos de nível 3 (h3) */
+h3 {
+    color: #e67e22; /* Define a cor do texto (laranja) */
+    margin-top: 30px; /* Adiciona uma margem no topo para separar do conteúdo anterior */
+}
+
+/* Estilo dos Cartões de Produto */
+/* Estiliza cada item de produto individualmente */
+.produto-item {
+    border: 1px solid #ddd; /* Adiciona uma borda cinza claro */
+    background-color: #fff; /* Define o fundo como branco */
+    padding: 15px; /* Adiciona espaçamento interno */
+    margin: 15px 0; /* Adiciona margem vertical entre os itens */
+    border-radius: 8px; /* Arredonda as bordas */
+    transition: transform 0.2s; /* Adiciona uma transição suave para a propriedade 'transform' */
+}
+
+/* Efeito ao passar o mouse sobre um item de produto */
+.produto-item:hover {
+    transform: scale(1.02); /* Aumenta levemente o tamanho do item */
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1); /* Adiciona uma sombra mais pronunciada */
+}
+
+/* Estilo do Botão Comprar */
+/* Estilização geral para botões (button) */
+button {
+    background-color: #27ae60; /* Define a cor de fundo (verde) */
+    color: white; /* Define a cor do texto como branco */
+    border: none; /* Remove a borda padrão */
+    padding: 10px 20px; /* Adiciona espaçamento interno */
+    font-size: 16px; /* Define o tamanho da fonte */
+    border-radius: 5px; /* Arredonda as bordas */
+    cursor: pointer; /* Muda o cursor para uma "mãozinha" ao passar por cima */
+    margin-top: 10px; /* Adiciona uma margem no topo */
+}
+
+/* Efeito ao passar o mouse sobre o botão */
+button:hover {
+    background-color: #219150; /* Escurece a cor de fundo */
+}
+
+/* Estiliza o rodapé (footer) da página */
+footer {
+    background-color: #eea30c3d; /* Define a cor de fundo do rodapé */
+    color: rgb(0, 0, 0); /* Define a cor do texto */
+    text-align: center; /* Centraliza o conteúdo do texto */
+    padding: 20px; /* Adiciona espaçamento interno */
+    margin-top: 20px; /* Adiciona uma margem no topo */
+}
+
+/* Estiliza os links (a) dentro do rodapé */
+footer a {
+    color:rgb(0, 0, 0); /* Define a cor do link como amarelo */
+}
+/* --- Estilos do Formulário de Cadastro --- */
+
+/* Caixa que envolve o formulário */
+.form-container {
+    background-color: #f9f9f9; /* Cor de fundo levemente cinza */
+    padding: 20px; /* Espaçamento interno */
+    border-radius: 8px; /* Bordas arredondadas */
+    border: 1px solid #ddd; /* Borda sutil */
+    max-width: 500px; /* Largura máxima do container */
+    margin: 0 auto; /* Centraliza o container na página */
+    text-align: left; /* Alinha o texto dos labels à esquerda */
+}
+
+/* Estilo dos Labels (Textos acima dos campos) */
+form label {
+    font-weight: bold; /* Texto em negrito */
+    display: block; /* Faz o label ocupar uma linha inteira */
+    margin-top: 10px; /* Margem acima de cada label */
+    color: #2c3e50; /* Cor do texto */
+}
+
+/* Estilo dos Inputs (Campos de digitação) e Select */
+form input, form select {
+    width: 100%; /* Faz o campo ocupar 100% da largura do container */
+    padding: 10px; /* Espaçamento interno do campo */
+    margin-top: 5px; /* Margem acima do campo */
+    border: 1px solid #ccc; /* Borda do campo */
+    border-radius: 5px; /* Bordas arredondadas */
+    box-sizing: border-box; /* Garante que o padding não altere a largura total do elemento */
+}
+
+/* Botão de Cadastro (Diferente do botão comprar) */
+.btn-cadastro {
+    width: 100%; /* Ocupa 100% da largura */
+    background-color: #020202; /* Cor de fundo laranja */
+    margin-top: 20px; /* Margem no topo */
+    font-size: 18px; /* Tamanho da fonte */
+    font-weight: bold; /* Texto em negrito */
+}
+
+/* Efeito ao passar o mouse sobre o botão de cadastro */
+.btn-cadastro:hover {
+    background-color: #3a3838; /* Cor de fundo laranja mais escura */
+}

@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>Petshop Fase 2</title>
+</head>
+<body>
+
+    <header>
+        <h1>Bem-vindo ao Nosso Petshop</h1>
+        
+        <nav>
+            <p>Navegue pelo nosso site:</p>  
+            <a href="#produtos">Produtos</a> | 
+            <a href="#servicos">Serviços</a> | 
+            <a href="#cadastro">Cadastro</a> | 
+            <a href="#contato">Contato</a>  
+        </nav>
+    </header>
+
+    <main>
+        
+        <section id="produtos">
+            <h2>Nossos Produtos</h2>
+
+            <h3>Acessórios</h3>
+            
+            <div class="produto-item">
+                <p>
+                    <strong>Produto:</strong> Coleira para Cães<br/>
+                    <strong>Descrição:</strong> Coleira de couro sintético, muito resistente.<br/>
+                    <strong>Valor:</strong> 25,00 R$
+                </p>
+                <button onclick="adicionarAoCarrinho('Coleira para Cães', '25,00 R$')">Comprar</button>
+            </div>
+
+            <div class="produto-item">
+                <p>
+                    <strong>Produto:</strong> Brinquedo (Bola de Borracha)<br/>
+                    <strong>Descrição:</strong> Bola que pula, ideal para cães ativos.<br/>
+                    <strong>Valor:</strong> 15,00 R$
+                </p>
+                <button onclick="adicionarAoCarrinho('Bola de Borracha', '15,00 R$')">Comprar</button>
+            </div>
+
+            <h3>Rações Não Perecíveis</h3>
+            
+            <div class="produto-item">
+                <p>
+                    <strong>Produto:</strong> Ração Cães Adultos 10kg<br/>
+                    <strong>Descrição:</strong> Sabor carne, indicada para cães de porte médio.<br/>
+                    <strong>Valor:</strong> 80,00 R$
+                </p>
+                <button onclick="adicionarAoCarrinho('Ração Cães 10kg', '80,00 R$')">Comprar</button>
+            </div>
+
+            <div class="produto-item">
+                <p>
+                    <strong>Produto:</strong> Ração Gatos Castrados 3kg<br/>
+                    <strong>Descrição:</strong> Ajuda no controle de peso do seu gato.<br/>
+                    <strong>Valor:</strong> 50,00 R$
+                </p>
+                <button onclick="adicionarAoCarrinho('Ração Gatos 3kg', '50,00 R$')">Comprar</button>
+            </div>
+
+            <h3>Higiene e Limpeza</h3>
+            
+            <div class="produto-item">
+                <p>
+                    <strong>Produto:</strong> Shampoo Anti-pulgas 500ml<br/>
+                    <strong>Descrição:</strong> Mata pulgas e carrapatos, cheiro agradável.<br/>
+                    <strong>Valor:</strong> 30,00 R$
+                </p>
+                <button onclick="adicionarAoCarrinho('Shampoo Anti-pulgas', '30,00 R$')">Comprar</button>
+            </div>
+
+            <div class="produto-item">
+                <p>
+                    <strong>Produto:</strong> Tapete Higiênico (Pacote 30 unidades)<br/>
+                    <strong>Descrição:</strong> Alta absorção, ideal para treino de filhotes.<br/>
+                    <strong>Valor:</strong> 40,00 R$
+                </p>
+                <button onclick="adicionarAoCarrinho('Tapete Higiênico', '40,00 R$')">Comprar</button>
+            </div>
+        </section>
+
+        <hr/>
+
+        <section id="servicos">
+            <h2>Nossos Serviços</h2>
+            <p>Oferecemos o melhor para o seu pet:</p>
+            
+            <div class="produto-item">
+                <ul>
+                    <li>Banho e Tosa Simples (Valor: 45,00 R$)</li>
+                    <li>Banho e Tosa com tele-busca (Valor: 60,00 R$)</li>
+                </ul>
+            </div>
+        </section>
+        
+        <hr/>
+
+        <section id="cadastro">
+            <h2>Cadastre-se e ganhe descontos!</h2>
+            <p>Preencha os dados abaixo para cadastrar o seu pet:</p>
+
+            <div class="form-container">
+                <form onsubmit="realizarCadastro(event)">
+                    
+                    <h3>Dados do Tutor</h3>
+                    <label for="nomeCliente">Nome Completo:</label>
+                    <input type="text" id="nomeCliente" placeholder="Ex: João Silva" required>
+
+                    <label for="emailCliente">E-mail:</label>
+                    <input type="email" id="emailCliente" placeholder="Ex: joao@email.com" required>
+
+                    <h3>Dados do Pet</h3>
+                    <label for="nomePet">Nome do Pet:</label>
+                    <input type="text" id="nomePet" placeholder="Ex: Rex" required>
+
+                    <label for="especiePet">Espécie:</label>
+                    <select id="especiePet">
+                        <option value="Cachorro">Cachorro</option>
+                        <option value="Gato">Gato</option>
+                        <option value="Outro">Outro</option>
+                    </select>
+
+                    <button type="submit" class="btn-cadastro">Cadastrar Pet</button>
+                </form>
+            </div>
+        </section>
+
+    </main>
+
+    <footer id="contato">
+        <h3>Informações de Contato</h3>
+        <p>
+            <strong>Autor:</strong> Nicolas Cardoso Papavaitsis<br/>
+            <strong>Projeto:</strong> Fundamentos de Sistemas Web - PUCRS Online<br/>
+            <strong>Telefone:</strong> (51) 99999-9999<br/>
+            <strong>Email:</strong> <a href="mailto:contato@petshop.com">contato@petshop.com</a>
+        </p>
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
